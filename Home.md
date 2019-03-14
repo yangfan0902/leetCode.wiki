@@ -78,5 +78,21 @@ class Solution {
     }
 }
 ```
+3.给定一个只包含整数的有序数组，每个元素都会出现两次，唯有一个数只会出现一次，找出这个数。
 
+示例 1:
+
+输入: [1,1,2,3,3,4,4,8,8]
+输出: 2
+```
+class Solution {
+    public int singleNonDuplicate(int[] nums) {
+        int n=0;
+        for(int i:nums){
+            n=n^i;
+        }
+        return n;
+    }
+}
+```
 
