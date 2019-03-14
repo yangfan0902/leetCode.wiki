@@ -14,7 +14,8 @@
 输出: 2
 说明: 8 的平方根是 2.82842..., 
      由于返回类型是整数，小数部分将被舍去。
-`class Solution {
+```
+class Solution {
     public int mySqrt(int x) {
         return sqrtHelper(0,x,x);
     }
@@ -30,6 +31,7 @@
             return sqrtHelper(l,mid,x);
         }
     }
-}`
+}
+```
 
 
